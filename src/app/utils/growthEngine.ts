@@ -1,22 +1,14 @@
-import { getAllExperiences } from "./timelineEngine";
-
-/* =========================
-   COUNT EXPERIENCES BY YEAR
-========================= */
+import { getAllExperiences } from "./timelineSort";
 
 export function getYearlyStats() {
   const data = getAllExperiences();
 
-  const stats: Record<string, number> = {};
+  const stats: Record<number, number> = {};
 
   data.forEach((item) => {
     const year = item.endYear ?? item.startYear;
 
-    if (!stats[year]) {
-      stats[year] = 0;
-    }
-
-    stats[year] += 1;
+    stats[year] = (stats[year] || 0) + 1;
   });
 
   return Object.entries(stats)

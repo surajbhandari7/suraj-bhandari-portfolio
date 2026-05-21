@@ -89,6 +89,7 @@ export default function Home() {
               src="/profile.png"
               alt="Suraj Bhandari"
               fill
+              sizes="(max-width: 800px) 200vw, 100vw"
               className="object-cover"
               priority
             />

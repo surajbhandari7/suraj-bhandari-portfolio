@@ -1,3 +1,10 @@
+import {
+  professionalExperience,
+  leadershipExperience,
+  researchExperience,
+  publicationExperience,
+} from "@/app/data/experience";
+
 export type ExperienceItem = {
   title: string;
   organization: string;
@@ -9,7 +16,6 @@ export type ExperienceItem = {
 
 /**
  * Sort newest first automatically
- * Uses endYear if exists, otherwise startYear
  */
 export function sortByLatest<T extends ExperienceItem>(data: T[]): T[] {
   return [...data].sort((a, b) => {
@@ -18,4 +24,16 @@ export function sortByLatest<T extends ExperienceItem>(data: T[]): T[] {
 
     return bYear - aYear;
   });
+}
+
+/**
+ * Merge all experience categories
+ */
+export function getAllExperiences(): ExperienceItem[] {
+  return [
+    ...professionalExperience,
+    ...leadershipExperience,
+    ...researchExperience,
+    ...publicationExperience,
+  ];
 }
