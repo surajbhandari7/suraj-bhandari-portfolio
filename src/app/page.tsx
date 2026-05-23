@@ -5,9 +5,9 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 
 const baseTags = [
-  "Next.js",
-  "AI Systems",
-  "Agriculture",
+  "Agricultural Economist",
+  "Financial Analyst",
+  "Project Appraisal and Evaluation",
   "Research",
   "Leadership",
   "Data Science",
