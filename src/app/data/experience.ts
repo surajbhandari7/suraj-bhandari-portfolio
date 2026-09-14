@@ -12,6 +12,23 @@ export type ExperienceItem = {
 ========================= */
 
 export const professionalExperience: ExperienceItem[] = [
+    {
+    title: "Daayitwa Nepal Public Policy Fellowship, 2026",
+    organization: "Daayitwa | Ministry of Agriculture, Forest, and Environment",
+    startYear: 2026,
+    endYear: 2026,
+    description:
+      "Conducted policy research on Operational Conditions and Key Issues of Cold Storage Facilities in Nepal, assessing infrastructure, investment, operating costs, governance, institutional coordination, and farmer access through quantitative and qualitative analysis.",
+    skills: [
+      "Policy Research",
+      "Agricultural Economics",
+      "Cold Chain Analysis",
+      "QGIS",
+      "Quantitative Analysis",
+      "Qualitative Research",
+      "Public Policy Analysis",
+    ],
+  },
   {
     title: "Agricultural Internship",
     organization: "Ramat Negev International Training Center, Israel",

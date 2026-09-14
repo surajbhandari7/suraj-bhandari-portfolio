@@ -55,7 +55,7 @@ export default function Home() {
 
           <p className="text-gray-300 mt-6 leading-relaxed max-w-xl">
             I work at the intersection of agriculture, data science, and
-            leadership — building real-world solutions for sustainability,
+            leadership building real-world solutions for sustainability,
             rural development, and crisis coordination.
           </p>
 
@@ -86,7 +86,7 @@ export default function Home() {
         >
           <div className="relative w-[320px] h-[320px] rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
             <Image
-              src="/profile.png"
+              src="/profile.JPG"
               alt="Suraj Bhandari"
               fill
               sizes="(max-width: 800px) 200vw, 100vw"
@@ -123,7 +123,7 @@ export default function Home() {
 
         {[
           { label: "Projects", value: "2+" },
-          { label: "Research", value: "2+" },
+          { label: "Research", value: "3+" },
           { label: "Leadership", value: "5+" },
           { label: "Experience", value: "3+ Years" },
         ].map((s, i) => (
